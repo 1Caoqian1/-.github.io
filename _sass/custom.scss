@@ -1,0 +1,127 @@
+// ============================================================
+// Professional theme overrides — Diego Sánchez Diéguez
+// ============================================================
+
+$accent:       #2563eb;
+$accent-dark:  #1d4ed8;
+$text-dark:    #0f172a;
+$text-body:    #334155;
+$bg-body:      #f1f5f9;
+$bg-card:      #ffffff;
+$bg-quote:     #eff6ff;
+$border-light: #e2e8f0;
+
+// ---- Body & global ----------------------------------------
+body {
+  background: $bg-body;
+  color: $text-body;
+}
+
+// ---- Links ------------------------------------------------
+a {
+  color: $accent;
+}
+a:active, a:focus, a:hover {
+  color: $accent-dark;
+}
+.header-right a {
+  color: $text-body;
+}
+.footer-container a {
+  color: $text-body;
+}
+.contact a {
+  color: $border-light;
+}
+.contact a:hover {
+  color: $accent;
+}
+
+// ---- Headings ---------------------------------------------
+h1, h2, h4 {
+  color: $text-dark;
+}
+
+h3 {
+  color: $text-dark;
+  border-bottom: 3px solid $accent;
+  font-weight: 400;
+}
+
+// ---- Tech skill badges ------------------------------------
+mark {
+  background-color: $accent;
+  color: #ffffff;
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-size: 85%;
+  box-shadow: 0 1px 3px rgba(37, 99, 235, 0.30);
+}
+
+// ---- Quote blocks -----------------------------------------
+p.quote {
+  border-left: 4px solid $accent;
+  background: $bg-quote;
+  border-radius: 0 6px 6px 0;
+  padding: 0.75rem 1.75rem;
+  color: #64748b;
+  font-style: italic;
+  text-align: left;
+}
+
+// ---- Profile image ----------------------------------------
+.profile-img {
+  border: 3px solid $accent;
+  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.12),
+              inset 0 0 16px rgba(0, 0, 0, 0.08);
+}
+
+// ---- Page sections as cards -------------------------------
+.intro-container,
+.list-container,
+.text-container {
+  background: $bg-card;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.07);
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+// ---- Header card with top accent bar ----------------------
+.header-contianer {
+  background: $bg-card;
+  border-top: 5px solid $accent;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.07);
+}
+
+// ---- Social icon buttons ----------------------------------
+.button--sacnite::before {
+  box-shadow: inset 0 0 0 35px $accent;
+}
+.button--sacnite:hover::before {
+  box-shadow: inset 0 0 0 2px $accent;
+}
+.button--sacnite:hover {
+  color: $accent;
+}
+
+// ---- Footer -----------------------------------------------
+.footer-container {
+  border-top: 1px solid $border-light;
+}
+
+// ---- Print: remove card backgrounds -----------------------
+@media print {
+  body { background: #fff; }
+  .intro-container,
+  .list-container,
+  .text-container,
+  .header-contianer {
+    background: #fff;
+    box-shadow: none;
+    border-radius: 0;
+    border-top: none;
+  }
+}
