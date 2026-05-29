@@ -1,5 +1,5 @@
 # Site
-repository: Git repository where your resume will be hosted, only required if you are hosting on GitHub (eg. sproogen/modern-resume-theme)
+repository: parra28/parra28.github.io
 favicon: images/icon.png
 
 # Content configuration version
@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: Diego Sánchez Diéguez
-title: Developer/SRE
+title: DevOps Engineer / SRE
 email: diegosanchezdie@gmail.com
 # email_title: Email (Email title override)
 phone: 671 584 053
@@ -52,42 +52,71 @@ orcid_username:
 about_title: Sobre mí
 about_profile_image: images/perfil.jpg
 about_content: | # this will include new lines to allow paragraphs
-    Posee 7 años de experiencia profesional en los que ha efectuado principalmente labores
-    de programación web en entornos de tramitación electrónica para la administración 
-    pública y actualmente desarrollando el puesto de DevOps "automatizar e integrar los procesos" . 
+    Soy **DevOps Engineer / SRE** con más de **14 años de experiencia** en el sector tecnológico.
+    He evolucionado desde el desarrollo web (Java, Spring) hasta especializarme en la automatización
+    de infraestructura, integración continua y entrega continua (CI/CD), y operaciones de plataformas cloud.
+
+    Actualmente trabajo en **Paradigma Digital**, donde gestiono el ecosistema de **Microsoft Azure DevOps**
+    para despliegues de plataformas de datos como Databricks y RStudio, colaborando con equipos multidisciplinares
+    para garantizar entregas ágiles y fiables.
+
+    Me apasiona **automatizar procesos**, reducir la fricción entre desarrollo y operaciones, y construir
+    infraestructuras resilientes y escalables. Siempre buscando aprender nuevas tecnologías y mejorar
+    los flujos de trabajo del equipo.
 
 content:
-    #    - title: Proyectos # Title for the section
-    #      layout: list # Type of content section (list/text)
-    #      content:
-    #          - layout: left
-    #            title: Project name
-    #            link: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-    #            link_text: Link Text
-    #            additional_links:
-    #                - title: Github page for project (eg. sproogen/modern-resume-theme)
-    #                  icon: fab fa-github
-    #                  url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-    #                - title: Github page for project (eg. sproogen/modern-resume-theme)
-    #                  icon: fab fa-github
-    #                  url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-    #            quote: >
-    #                Short overview of the project (optional)
-    #            description: | # this will include new lines to allow paragraphs
-    #                Description about the work on/with the project
+    - title: Habilidades Técnicas
+      layout: list
+      content:
+          - layout: left
+            title: Cloud & DevOps
+            description: | # this will include new lines to allow paragraphs
+                - <mark>Microsoft Azure</mark> / <mark>Azure DevOps</mark> (Pipelines, Repos, Boards)
+                - <mark>Terraform</mark> — Infrastructure as Code
+                - <mark>CI/CD</mark> — diseño e implementación de pipelines automatizados
+                - <mark>Git</mark> / GitFlow / trunk-based development
+          - layout: left
+            title: Contenedores & Orquestación
+            description: | # this will include new lines to allow paragraphs
+                - <mark>Kubernetes</mark> — despliegue, gestión y escalado de clusters
+                - <mark>Docker</mark> / Docker Compose
+                - <mark>Helm</mark> — gestión de paquetes Kubernetes
+          - layout: left
+            title: Plataformas & Virtualización
+            description: | # this will include new lines to allow paragraphs
+                - <mark>Databricks</mark> / <mark>RStudio</mark> — plataformas de datos
+                - <mark>VMware</mark> / <mark>OpenStack</mark> — virtualización de servidores
+                - <mark>Linux</mark> — administración de sistemas
+          - layout: left
+            title: Monitorización & Observabilidad
+            description: | # this will include new lines to allow paragraphs
+                - Stack <mark>ELK</mark> (Elasticsearch, Logstash, Kibana) — logs centralizados
+                - <mark>Prometheus</mark> / <mark>Grafana</mark> — métricas e infraestructura
+          - layout: left
+            title: Desarrollo
+            description: | # this will include new lines to allow paragraphs
+                - <mark>Java</mark> / Spring Boot — desarrollo web y backend
+                - <mark>Python</mark> — scripting y automatización
+                - <mark>Bash</mark> / Shell scripting
+                - HTML / CSS / JavaScript
+
     - title: Experiencia
       layout: list
       content:
           - layout: left
             border: weak
             title: Paradigma Digital
-            sub_title: DevOps
+            sub_title: DevOps Engineer
             caption: Junio 2022 - Actualidad
             link: https://www.paradigmadigital.com/
             quote: >
                 Paradigma Digital es una consultora tecnológica española especializada en transformación digital, desarrollo de productos digitales y metodologías ágiles. Con más de 15 años de experiencia, combina estrategia, diseño y tecnología para ayudar a grandes empresas a innovar, escalar y adaptarse al cambio. Forma parte de la comunidad B Corp, apostando por un modelo de negocio responsable y sostenible.
             description: | # this will include new lines to allow paragraphs
-                Encargado del ecosistema de <mark>Microsoft Azure DevOps</mark> para despliegues Databrick, RStudio ... .
+                Responsable del ecosistema de <mark>Microsoft Azure DevOps</mark> para plataformas de datos de clientes del sector banca y seguros.
+                - Diseño y mantenimiento de pipelines CI/CD para despliegues en <mark>Databricks</mark> y <mark>RStudio</mark>
+                - Gestión de infraestructura como código con <mark>Terraform</mark>
+                - Coordinación con equipos de desarrollo para garantizar entregas continuas y fiables
+                - Gestión de repositorios, permisos y políticas de rama en <mark>Azure Repos</mark>
           - layout: left
             border: weak
             title: IDOM
@@ -106,13 +135,16 @@ content:
           - layout: left
             border: weak
             title: IDOM
-            sub_title: Full Stack Development
+            sub_title: Full Stack Developer
             caption: Marzo 2019 - Mayo 2021
             link: https://www.idom.com
             quote: >
                 Empresa independiente que presta servicios profesionales de Consultoría, Ingeniería y Arquitectura, unidos en torno a una forma de hacer, unos objetivos comunes y al servicio de nuestros clientes.
             description: | # this will include new lines to allow paragraphs
-                Encargado de desarrollo y administracion de sistemas de todo en el entorno <mark>Smart Cities</mark>.
+                Desarrollo y administración de sistemas en el entorno <mark>Smart Cities</mark>.
+                - Desarrollo de APIs REST con <mark>Java</mark> / Spring Boot
+                - Integración con dispositivos IoT y sistemas de datos urbanos
+                - Administración de servidores Linux y despliegue de aplicaciones web
           - layout: left
             border: weak
             title: Everis
@@ -188,18 +220,14 @@ content:
           - layout: left
             border: weak
             title: I.E.S Cantillana
-            sub_title: Tecnico en Explotaciones de Sistemas Informáticos
+            sub_title: Técnico en Explotaciones de Sistemas Informáticos
             caption: 2006 - 2008
-    #            quote: >
-    #                Short institution or course description (optional)
-    #            description: | # this will include new lines to allow paragraphs
-    #                Description of qualification
-#    - title: A Little More About Me
-#      layout: text
-#      content: | # this will include new lines to allow paragraphs
-#          This is where you can write a little more about yourself. You could title this section **Interests** and include some of your other interests.
 
-#          Or you could title it **Skills** and write a bit more about things that make you more desirable, like *leadership* or *teamwork*
+    - title: Idiomas
+      layout: text
+      content: | # this will include new lines to allow paragraphs
+          - **Español** — Nativo
+          - **Inglés** — Nivel medio (lectura técnica fluida)
 
 # Footer
 footer_show_references: true
