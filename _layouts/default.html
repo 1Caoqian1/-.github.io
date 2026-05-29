@@ -5,7 +5,9 @@
 
 <body class="{% if site.darkmode == true and site.darkmode != 'never' %}dark{% endif %}">
 
-  {%- include header.html -%}
+  <div class="site-header-bg">
+    {%- include header.html -%}
+  </div>
 
   <main class="page-content" aria-label="Content">
     <div class="wrapper">
