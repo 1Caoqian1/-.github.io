@@ -1,9 +1,9 @@
-# Project template
 - layout: top-middle
-  name: Project name
-  link: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
-  github: Github page for project (eg. sproogen/modern-resume-theme)(optional)
+  name: 个人学术主页
+  link: https://1caoqian1.github.io
+  github: 1Caoqian1/-.github.io
   quote: >
-    Short overview of the project (optional)
-  description: | # this will include new lines to allow paragraphs
-    Description about the work on/with the project
+    基于 modern-resume-theme 构建的个人网站
+  description: |
+    运用规范化 AI 开发流程完成的个人学术主页，包含个人简介、研究方向、技能与项目展示。
+    采用 Jekyll + GitHub Pages 部署，桌面端与移动端均可正常访问。
