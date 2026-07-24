@@ -1,9 +1,17 @@
-# Education Template
 - layout: left
-  name: Institution name
-  dates: Date Range (eg. 2016 - 2019)
-  qualification: Qualifications (eg. BA Performing Arts)
+  name: 深圳大学
+  dates: 2025 - 至今
+  qualification: 管理科学与工程 · 硕士
   quote: >
-    Short institution or course description (optional)
-  description: | # this will include new lines to allow paragraphs
-    Description of qualification
+    研究方向：在线医疗
+  description: |
+    研究生专业成绩 GPA 3.83，关注互联网医疗平台、患者行为分析与医疗服务数字化转型。
+
+- layout: left
+  name: 河南工业大学
+  dates: 2021 - 2025
+  qualification: 电子商务 · 学士
+  quote: >
+    本科成绩专业前 10%
+  description: |
+    连续三年获评"优秀学生干部"，具备扎实的电商与数据分析基础。
